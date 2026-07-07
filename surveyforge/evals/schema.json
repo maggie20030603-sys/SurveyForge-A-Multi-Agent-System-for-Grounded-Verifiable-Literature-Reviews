@@ -1,0 +1,91 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SurveyForge Ground Truth Eval Set",
+  "description": "Human-verified ground truth for the 14 research articles in the MDPI Mathematics special issue 'Statistical Analysis and Data Science for Complex Data'. Each agent's output is scored against these records.",
+  "type": "object",
+  "properties": {
+    "special_issue": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "journal": { "type": "string" },
+        "guest_editor": { "type": "string" },
+        "affiliation": { "type": "string" },
+        "scope_keywords": { "type": "array", "items": { "type": "string" } },
+        "complex_data_axes": {
+          "type": "array",
+          "description": "The cross-cutting analytical axis woven through every body section.",
+          "items": { "type": "string" }
+        },
+        "sections": {
+          "type": "array",
+          "description": "The six body-section taxonomy the Taxonomist agent is scored against.",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "papers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "doi", "title", "authors", "section", "complex_data_features", "methods"],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "description": "1-14, in section order (matches [1]-[14] citation placeholders in the draft introduction)."
+          },
+          "citation_ref": { "type": "string", "description": "Placeholder label used in the draft, e.g. '[1]'." },
+          "doi": { "type": "string", "description": "Authoritative DOI. Reader/Writer citations are checked against this." },
+          "url": { "type": "string" },
+          "title": { "type": "string" },
+          "authors": { "type": "array", "items": { "type": "string" } },
+          "year": { "type": "integer" },
+          "pages": { "type": "integer" },
+          "section": {
+            "type": "string",
+            "description": "GROUND TRUTH section assignment. Taxonomist accuracy is scored against this field."
+          },
+          "section_number": { "type": "integer" },
+          "complex_data_features": {
+            "type": "array",
+            "description": "Which complex-data structures the paper handles. Reader Method-Card completeness is scored against this.",
+            "items": {
+              "type": "string",
+              "enum": ["censoring", "measurement_error", "missingness", "high_dimensionality", "imbalance", "dependence"]
+            }
+          },
+          "methods": {
+            "type": "array",
+            "description": "Key statistical/ML methods. Used to score Reader extraction and to catch Writer hallucination.",
+            "items": { "type": "string" }
+          },
+          "statistical_principles": {
+            "type": "array",
+            "description": "Cross-cutting inferential principles (MLE, regularization, semiparametric/sieve, Bayesian, etc.).",
+            "items": { "type": "string" }
+          },
+          "application_domain": { "type": "string" },
+          "real_data": {
+            "type": "array",
+            "description": "Real datasets used, for grounding checks on the empirical-demonstration claims.",
+            "items": { "type": "string" }
+          },
+          "key_findings": {
+            "type": "array",
+            "description": "One-to-three atomic, source-grounded claims. Writer/Verifier grounding-precision is scored against these.",
+            "items": { "type": "string" }
+          },
+          "taxonomy_tension": {
+            "type": ["object", "null"],
+            "description": "Non-null iff this paper sits awkwardly in its section. This is the ground truth for the tension-detection feature.",
+            "properties": {
+              "type": { "type": "string", "enum": ["cross_section", "split_theme"] },
+              "note": { "type": "string" },
+              "related_paper_ids": { "type": "array", "items": { "type": "integer" } }
+            }
+          }
+        }
+      }
+    }
+  }
+}

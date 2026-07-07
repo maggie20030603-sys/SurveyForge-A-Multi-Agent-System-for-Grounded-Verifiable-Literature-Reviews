@@ -1,0 +1,344 @@
+{
+  "special_issue": {
+    "title": "Statistical Analysis and Data Science for Complex Data",
+    "journal": "Mathematics (MDPI)",
+    "guest_editor": "Li-Pang Chen",
+    "affiliation": "Department of Statistics, National Chengchi University, Taipei, Taiwan",
+    "scope_keywords": ["biostatistics", "bioinformatics", "causal inference", "meta-analysis", "statistical process control", "survival analysis"],
+    "complex_data_axes": ["censoring", "measurement_error", "missingness", "high_dimensionality", "imbalance", "dependence"],
+    "sections": [
+      "Survival Data Analysis",
+      "Time Series Analysis",
+      "Causal Inference",
+      "Bioinformatics Studies",
+      "Deep Learning and Supervised Learning",
+      "Other Complex Data Analysis"
+    ]
+  },
+  "papers": [
+    {
+      "id": 1,
+      "citation_ref": "[1]",
+      "doi": "10.3390/math13142264",
+      "url": "https://www.mdpi.com/2227-7390/13/14/2264",
+      "title": "A Goodness-of-Fit Test for Log-Linearity in Cox Proportional Hazards Model Under Monotonic Covariate Effects",
+      "authors": ["Huan Chen", "Chuan-Fa Tang"],
+      "year": 2025,
+      "pages": 12,
+      "section": "Survival Data Analysis",
+      "section_number": 2,
+      "complex_data_features": ["censoring"],
+      "methods": ["Cox proportional hazards model", "partial-likelihood goodness-of-fit test", "isotonic regression", "monotonic covariate effects"],
+      "statistical_principles": ["partial-likelihood inference", "hypothesis testing"],
+      "application_domain": "biostatistics (cancer survival)",
+      "real_data": ["breast cancer data", "NCCTG lung cancer data"],
+      "key_findings": [
+        "Proposes a partial-likelihood-based goodness-of-fit test for the log-linear effect assumption in the univariate Cox PH model.",
+        "Simulation shows the test controls type I error and is consistent across scenarios."
+      ],
+      "taxonomy_tension": null
+    },
+    {
+      "id": 2,
+      "citation_ref": "[2]",
+      "doi": "10.3390/math13030424",
+      "url": "https://www.mdpi.com/2227-7390/13/3/424",
+      "title": "Analysis of Receiver Operating Characteristic Curves for Cure Survival Data and Mismeasured Biomarkers",
+      "authors": ["Li-Pang Chen"],
+      "year": 2025,
+      "pages": 27,
+      "section": "Survival Data Analysis",
+      "section_number": 2,
+      "complex_data_features": ["censoring", "measurement_error"],
+      "methods": ["cure model", "ROC curve estimation", "AUC estimation", "measurement-error correction"],
+      "statistical_principles": ["maximum-likelihood inference", "asymptotic theory"],
+      "application_domain": "biostatistics (survival with cure fraction)",
+      "real_data": [],
+      "key_findings": [
+        "Estimates the ROC curve and AUC for cure survival data when biomarkers are subject to measurement error.",
+        "Proposes a correction procedure and establishes theoretical properties."
+      ],
+      "taxonomy_tension": {
+        "type": "cross_section",
+        "note": "ROC/AUC theme shared with paper #11 (Liu et al.) which currently sits in Deep Learning/Supervised Learning. Candidate for explicit cross-referencing between the survival section and the AUC/Youden material.",
+        "related_paper_ids": [11]
+      }
+    },
+    {
+      "id": 3,
+      "citation_ref": "[3]",
+      "doi": "10.3390/math12101453",
+      "url": "https://www.mdpi.com/2227-7390/12/10/1453",
+      "title": "Computation of the Mann-Whitney Effect under Parametric Survival Copula Models",
+      "authors": ["Kosuke Nakazono", "Yu-Cheng Lin", "Gen-Yih Liao", "Ryuji Uozumi", "Takeshi Emura"],
+      "year": 2024,
+      "pages": 22,
+      "section": "Survival Data Analysis",
+      "section_number": 2,
+      "complex_data_features": ["censoring", "dependence"],
+      "methods": ["Mann-Whitney effect", "parametric survival copula models", "Clayton copula", "Gumbel copula"],
+      "statistical_principles": ["maximum-likelihood inference", "copula dependence modeling"],
+      "application_domain": "biostatistics (two-group survival comparison)",
+      "real_data": ["DNA aneuploid/diploid tumor data", "tongue cancer data"],
+      "key_findings": [
+        "Proposes a copula-based approach to compute the Mann-Whitney effect under dependence between two groups.",
+        "Develops a Shiny web app implementing the method."
+      ],
+      "taxonomy_tension": null
+    },
+    {
+      "id": 4,
+      "citation_ref": "[4]",
+      "doi": "10.3390/math12233667",
+      "url": "https://www.mdpi.com/2227-7390/12/23/3667",
+      "title": "Semiparametric Analysis of Additive-Multiplicative Hazards Model with Interval-Censored Data and Panel Count Data",
+      "authors": ["Tong Wang", "Yang Li", "Jianguo Sun", "Shuying Wang"],
+      "year": 2024,
+      "pages": 14,
+      "section": "Survival Data Analysis",
+      "section_number": 2,
+      "complex_data_features": ["censoring", "dependence"],
+      "methods": ["additive-multiplicative hazards model", "interval-censored data", "panel count data", "nonhomogeneous Poisson process", "gamma frailty", "sieve MLE with Bernstein polynomials"],
+      "statistical_principles": ["sieve maximum-likelihood estimation", "semiparametric inference"],
+      "application_domain": "survival analysis (joint failure-time and recurrent-event)",
+      "real_data": [],
+      "key_findings": [
+        "Proposes a semiparametric joint regression framework for interval-censored data and panel count data.",
+        "Uses a gamma frailty to model correlation and a Bernstein-polynomial sieve MLE for estimation."
+      ],
+      "taxonomy_tension": null
+    },
+    {
+      "id": 5,
+      "citation_ref": "[5]",
+      "doi": "10.3390/math13010115",
+      "url": "https://www.mdpi.com/2227-7390/13/1/115",
+      "title": "EWMA Control Chart Integrated with Time Series Models for COVID-19 Surveillance",
+      "authors": ["Chen-Rui Hsu", "Hsiuying Wang"],
+      "year": 2025,
+      "pages": 15,
+      "section": "Time Series Analysis",
+      "section_number": 3,
+      "complex_data_features": ["dependence"],
+      "methods": ["EWMA control chart", "ARIMA", "VARMA", "residual-based monitoring"],
+      "statistical_principles": ["statistical process control", "time-series modeling"],
+      "application_domain": "statistical process control / epidemiology (COVID-19)",
+      "real_data": ["India COVID-19 data", "Malaysia COVID-19 data", "Thailand COVID-19 data"],
+      "key_findings": [
+        "Monitors residuals of ARIMA/VARMA models with an EWMA control chart instead of raw case counts.",
+        "Detects outbreak signals earlier than the conventional EWMA chart on three national datasets."
+      ],
+      "taxonomy_tension": null
+    },
+    {
+      "id": 6,
+      "citation_ref": "[6]",
+      "doi": "10.3390/math13010152",
+      "url": "https://www.mdpi.com/2227-7390/13/1/152",
+      "title": "Reconstruction and Prediction of Chaotic Time Series with Missing Data: Leveraging Dynamical Correlations Between Variables",
+      "authors": ["Jingchan Lv", "Hongcun Mao", "Yu Wang", "Zhihai Yao"],
+      "year": 2025,
+      "pages": 26,
+      "section": "Time Series Analysis",
+      "section_number": 3,
+      "complex_data_features": ["missingness", "dependence"],
+      "methods": ["Non-Stationary Transformer", "LightGBM", "chaotic time series reconstruction", "deep learning"],
+      "statistical_principles": ["machine learning", "dynamical-systems modeling"],
+      "application_domain": "chaotic dynamical systems (Lorenz family)",
+      "real_data": ["Lorenz system", "Hyperchaotic Lorenz", "Coupled Lorenz", "Conservative chaotic system"],
+      "key_findings": [
+        "Integrates Non-Stationary Transformers with LightGBM to reconstruct missing values in chaotic time series.",
+        "Maintains low prediction error even at 30-50% missing rates."
+      ],
+      "taxonomy_tension": {
+        "type": "split_theme",
+        "note": "Deep-learning-on-time-series application, same theme as paper #12 (Sun et al., CNN-Transformer for carbon emissions) which currently sits in Deep Learning/Supervised Learning. The two DL-on-time-series papers are split across the Time Series and Deep Learning sections; consider consolidating or cross-referencing.",
+        "related_paper_ids": [12]
+      }
+    },
+    {
+      "id": 7,
+      "citation_ref": "[7]",
+      "doi": "10.3390/math12142265",
+      "url": "https://www.mdpi.com/2227-7390/12/14/2265",
+      "title": "Analyzing Treatment Effect by Integrating Existing Propensity Score and Outcome Regressions with Heterogeneous Covariate Sets",
+      "authors": ["Yi-Hau Chen", "Szu-Yuan Hsu", "Jie-Huei Wang", "Chien-Chou Su"],
+      "year": 2024,
+      "pages": 17,
+      "section": "Causal Inference",
+      "section_number": 4,
+      "complex_data_features": ["missingness", "high_dimensionality"],
+      "methods": ["propensity score regression", "outcome regression", "generalized meta-analysis", "data integration", "heterogeneous covariate sets"],
+      "statistical_principles": ["causal inference", "meta-analysis", "asymptotic theory"],
+      "application_domain": "causal inference (epidemiology; waist circumference and hypertension)",
+      "real_data": ["waist circumference / hypertension study data"],
+      "key_findings": [
+        "Extends generalized meta-analysis to integrate PS and outcome regressions across datasets with heterogeneous covariate sets.",
+        "Uses a reference dataset with the complete covariate set and establishes the estimator's asymptotic distribution."
+      ],
+      "taxonomy_tension": null
+    },
+    {
+      "id": 8,
+      "citation_ref": "[8]",
+      "doi": "10.3390/math13010106",
+      "url": "https://www.mdpi.com/2227-7390/13/1/106",
+      "title": "Adaptive Reduction of Curse of Dimensionality in Nonparametric Instrumental Variable Estimation",
+      "authors": ["Ming-Yueh Huang", "Kwun Chuen Gary Chan"],
+      "year": 2025,
+      "pages": 20,
+      "section": "Causal Inference",
+      "section_number": 4,
+      "complex_data_features": ["high_dimensionality"],
+      "methods": ["nonparametric instrumental variable estimation", "sufficient dimension reduction", "treatment-effect identification"],
+      "statistical_principles": ["nonparametric inference", "causal inference", "semiparametric efficiency"],
+      "application_domain": "causal inference (IV treatment effects)",
+      "real_data": [],
+      "key_findings": [
+        "Investigates nonparametric identification of treatment effects within sufficient dimension reduction models.",
+        "Shows maximal dimension reduction may not yield efficient estimators and gives conditions for efficiency."
+      ],
+      "taxonomy_tension": null
+    },
+    {
+      "id": 9,
+      "citation_ref": "[9]",
+      "doi": "10.3390/math12101422",
+      "url": "https://www.mdpi.com/2227-7390/12/10/1422",
+      "title": "Data-Adaptive Multivariate Test for Genomic Studies Using Fused Lasso",
+      "authors": ["Masao Ueki"],
+      "year": 2024,
+      "pages": 16,
+      "section": "Bioinformatics Studies",
+      "section_number": 5,
+      "complex_data_features": ["high_dimensionality", "dependence"],
+      "methods": ["fused lasso", "data-adaptive multivariate test", "genomic association testing"],
+      "statistical_principles": ["regularization and variable selection", "hypothesis testing"],
+      "application_domain": "bioinformatics (genomic studies)",
+      "real_data": [],
+      "key_findings": [
+        "Proposes a data-adaptive multivariate test for genomic studies based on the fused lasso.",
+        "Exploits ordering/adjacency structure among variables to improve power."
+      ],
+      "taxonomy_tension": null
+    },
+    {
+      "id": 10,
+      "citation_ref": "[10]",
+      "doi": "10.3390/math12142209",
+      "url": "https://www.mdpi.com/2227-7390/12/14/2209",
+      "title": "Cancer Diagnosis by Gene-Environment Interactions via Combination of SMOTE-Tomek and Overlapped Group Screening Approaches with Application to Imbalanced TCGA Clinical and Genomic Data",
+      "authors": ["Jie-Huei Wang", "Cheng-Yu Liu", "You-Ruei Min", "Zih-Han Wu", "Po-Lin Hou"],
+      "year": 2024,
+      "pages": 24,
+      "section": "Bioinformatics Studies",
+      "section_number": 5,
+      "complex_data_features": ["high_dimensionality", "imbalance"],
+      "methods": ["SMOTE-Tomek", "overlapped group screening", "binary logistic regression", "gene-environment interaction", "pathway integration"],
+      "statistical_principles": ["regularization and variable selection", "class-imbalance correction"],
+      "application_domain": "bioinformatics (cancer genomics, TCGA)",
+      "real_data": ["TCGA lung adenocarcinoma", "TCGA breast invasive carcinoma"],
+      "key_findings": [
+        "Combines SMOTE-Tomek rebalancing with overlapped group screening to identify gene-environment interactions.",
+        "Recommends ordering balancing before feature screening for high-dimensional imbalanced data."
+      ],
+      "taxonomy_tension": null
+    },
+    {
+      "id": 11,
+      "citation_ref": "[11]",
+      "doi": "10.3390/math12132118",
+      "url": "https://www.mdpi.com/2227-7390/12/13/2118",
+      "title": "Joint Statistical Inference for the Area under the ROC Curve and Youden Index under a Density Ratio Model",
+      "authors": ["Siyan Liu", "Qinglong Tian", "Yukun Liu", "Pengfei Li"],
+      "year": 2024,
+      "pages": 21,
+      "section": "Deep Learning and Supervised Learning",
+      "section_number": 6,
+      "complex_data_features": ["dependence"],
+      "methods": ["semiparametric density ratio model", "AUC estimation", "Youden index", "maximum empirical likelihood", "confidence region", "hypothesis test"],
+      "statistical_principles": ["empirical-likelihood inference", "semiparametric inference", "asymptotic theory"],
+      "application_domain": "biostatistics (biomarker diagnostic accuracy)",
+      "real_data": ["Duchenne Muscular Dystrophy data"],
+      "key_findings": [
+        "Establishes joint asymptotic normality of the MELE of (AUC, Youden index) under a density ratio model.",
+        "Proposes a test for whether a biomarker simultaneously exceeds target AUC and Youden values."
+      ],
+      "taxonomy_tension": {
+        "type": "cross_section",
+        "note": "This is a semiparametric density-ratio / empirical-likelihood paper on AUC and the Youden index; it has no deep-learning content and sits awkwardly under 'Deep Learning and Supervised Learning'. Its ROC/AUC theme is shared with paper #2 (Chen, cure-model ROC). Options: rename section 6, move to an 'Other Complex Data Analysis' section, or add explicit cross-referencing to the survival ROC material.",
+        "related_paper_ids": [2]
+      }
+    },
+    {
+      "id": 12,
+      "citation_ref": "[12]",
+      "doi": "10.3390/math13121924",
+      "url": "https://www.mdpi.com/2227-7390/13/12/1924",
+      "title": "Hierarchical Multi-Scale Decomposition and Deep Learning Ensemble Framework for Enhanced Carbon Emission Prediction",
+      "authors": ["Yinuo Sun", "Zhaoen Qu", "Zhuodong Liu", "Xiangyu Li"],
+      "year": 2025,
+      "pages": 34,
+      "section": "Deep Learning and Supervised Learning",
+      "section_number": 6,
+      "complex_data_features": ["dependence"],
+      "methods": ["CEEMDAN decomposition", "CNN", "Transformer", "multi-head attention", "adaptive ensemble", "deep learning"],
+      "statistical_principles": ["machine learning", "ensemble modeling", "time-series decomposition"],
+      "application_domain": "deep learning (carbon emission forecasting)",
+      "real_data": ["four real-world carbon emission datasets (133,225 observations)"],
+      "key_findings": [
+        "Proposes a CEEMDAN-CNN-Transformer ensemble that decomposes emission series into intrinsic mode functions.",
+        "Reports a 13.3% RMSE reduction over 12 state-of-the-art baselines."
+      ],
+      "taxonomy_tension": {
+        "type": "split_theme",
+        "note": "Deep-learning-on-time-series application, same theme as paper #6 (Lv et al., Transformer+LightGBM for chaotic time series) which currently sits in Time Series Analysis. The two DL-on-time-series papers are split across sections; consider consolidating or cross-referencing.",
+        "related_paper_ids": [6]
+      }
+    },
+    {
+      "id": 13,
+      "citation_ref": "[13]",
+      "doi": "10.3390/math13030486",
+      "url": "https://www.mdpi.com/2227-7390/13/3/486",
+      "title": "Generalizable Storm Surge Risk Modeling",
+      "authors": ["Mahlon Scott", "Hsin-Hsiung Huang"],
+      "year": 2025,
+      "pages": 10,
+      "section": "Other Complex Data Analysis",
+      "section_number": 7,
+      "complex_data_features": ["dependence", "high_dimensionality"],
+      "methods": ["Bayesian hierarchical model", "Gaussian processes", "spatial random effects", "extreme-value estimation"],
+      "statistical_principles": ["Bayesian computation", "spatial statistics", "extreme-value theory"],
+      "application_domain": "environmental statistics (coastal storm surge)",
+      "real_data": ["coastal storm surge observations 1979-2019"],
+      "key_findings": [
+        "Introduces a Bayesian hierarchical model with Gaussian processes for spatial random effects in storm surge risk.",
+        "Generalizes 100-year return-surge predictions to nearby unmonitored coastal regions."
+      ],
+      "taxonomy_tension": null
+    },
+    {
+      "id": 14,
+      "citation_ref": "[14]",
+      "doi": "10.3390/math13111717",
+      "url": "https://www.mdpi.com/2227-7390/13/11/1717",
+      "title": "Conditional Quantization for Some Discrete Distributions",
+      "authors": ["Edgar A. Gonzalez", "Mrinal Kanti Roychowdhury", "David A. Salinas", "Vishal Veeramachaneni"],
+      "year": 2025,
+      "pages": 16,
+      "section": "Other Complex Data Analysis",
+      "section_number": 7,
+      "complex_data_features": [],
+      "methods": ["conditional quantization", "Borel probability measure approximation", "discrete distribution quantization"],
+      "statistical_principles": ["probability theory", "quantization theory"],
+      "application_domain": "probability theory (quantization of discrete distributions)",
+      "real_data": [],
+      "key_findings": [
+        "Determines conditional quantization for finite and infinite discrete distributions.",
+        "States a conjecture and open problems on conditional quantization."
+      ],
+      "taxonomy_tension": null
+    }
+  ]
+}

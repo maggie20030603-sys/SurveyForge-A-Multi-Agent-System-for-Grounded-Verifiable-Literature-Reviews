@@ -1,0 +1,9 @@
+# SurveyForge dependencies
+mcp>=1.0.0
+httpx>=0.27.0
+jsonschema>=4.0.0
+pypdf>=4.0.0
+# Optional LLM backends (only needed for non-echo runs):
+#   google-genai   # for LLM_BACKEND=gemini / EMBED_BACKEND=gemini
+#   anthropic      # for LLM_BACKEND=anthropic
+#   scikit-learn   # for correction-clustering (Day-4 style failure mining)
